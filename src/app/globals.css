@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  @apply bg-ivory font-sans text-[1.0625rem] leading-[1.7] text-charcoal antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #171717;
+  color: #f4f0e8;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@layer components {
+  /* Type scale — H1 64–88px, H2 42–60px, H3 24–32px, body 16–18px, small 12–14px (desktop), fluid on mobile. */
+  .t-h1 {
+    @apply font-display font-normal text-balance;
+    font-size: clamp(3rem, 8.4vw, 5.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.012em;
+  }
+  .t-h2 {
+    @apply font-display font-normal text-balance;
+    font-size: clamp(2.625rem, 5vw, 3.75rem);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+  }
+  .t-h3 {
+    @apply font-display font-medium text-balance;
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+    line-height: 1.15;
+  }
+  .t-lede {
+    @apply font-display text-pretty;
+    font-size: clamp(1.375rem, 2.1vw, 1.75rem);
+    line-height: 1.4;
+  }
+  .label {
+    @apply font-sans text-xs font-medium uppercase tracking-label;
+  }
+  .prose-editorial {
+    @apply max-w-[62ch] text-pretty;
+  }
+  .prose-editorial > * + * {
+    @apply mt-5;
+  }
+
+  .link-line {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 100% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    padding-bottom: 4px;
+    transition: background-size 500ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .link-line:hover {
+    background-size: 0% 1px;
+    background-position: 100% 100%;
+  }
+
+  .img-zoom img {
+    transition: transform 1200ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .group:hover .img-zoom img,
+  .group:focus-visible .img-zoom img {
+    transform: scale(1.035);
+  }
+
+  .hero-settle {
+    animation: settle 2.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  @keyframes settle {
+    from {
+      transform: scale(1.07);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .field {
+    @apply block w-full border-0 border-b border-charcoal/40 bg-transparent px-0 py-3 text-base text-charcoal placeholder:text-ink-soft/70 rounded-none;
+    transition: border-color 300ms;
+  }
+  .field:hover {
+    @apply border-charcoal;
+  }
+  .field:focus-visible {
+    @apply border-charcoal outline-none;
+    box-shadow: 0 1px 0 0 #171717;
+  }
+  select.field {
+    @apply cursor-pointer appearance-none pr-8;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none' stroke='%23171717' stroke-width='1.2'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 2px center;
+  }
+
+  .nav-link {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 0% 1px;
+    padding-block: 6px;
+    transition: background-size 500ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .nav-link:hover,
+  .nav-link[aria-current="page"] {
+    background-size: 100% 1px;
+  }
+
+  .t-hero {
+    @apply font-display font-normal uppercase;
+    font-size: clamp(2.6rem, 8.4vw, 5.5rem);
+    line-height: 0.98;
+    letter-spacing: 0.012em;
+  }
+  .rise {
+    display: block;
+    animation: rise 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: var(--d, 0s);
+  }
+  @keyframes rise {
+    from {
+      transform: translateY(112%);
+    }
+    to {
+      transform: none;
+    }
+  }
+  .fade-in {
+    animation: fade-in 1s ease both;
+    animation-delay: var(--d, 0s);
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  /* Full-bleed horizontal scroller that still lines up with the page container. */
+  .scroller-pad {
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 640px) {
+    .scroller-pad {
+      padding-inline: 2rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    .scroller-pad {
+      padding-inline-start: max(3.5rem, calc((100vw - 1560px) / 2 + 3.5rem));
+      padding-inline-end: 3.5rem;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .hero-video {
+    display: none;
+  }
+}

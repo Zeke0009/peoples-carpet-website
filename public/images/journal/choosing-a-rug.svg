@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Placeholder image">
+<defs><filter id="g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4" result="n"/><feColorMatrix in="n" type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.22"/></feComponentTransfer></filter><pattern id="rows" width="14" height="10" patternUnits="userSpaceOnUse"><rect y="8.5" width="14" height="1.5" fill="#000" opacity="0.06"/></pattern></defs>
+<rect width="1600" height="1000" fill="#A79A80"/><rect y="600" width="1600" height="400" fill="#CFC2A8"/><rect x="128" y="100" width="320" height="420" fill="#fff" opacity="0.55"/><path d="M128 520L608 900L800 900L448 520z" fill="#fff" opacity="0.14"/><path d="M343 672H1257L1344 952H256z" fill="#5E6355"/><path d="M395.3 700H1204.7L1283.1 924H316.9z" fill="#8E9282" opacity="0.85"/><path d="M482.3 739.2H1117.7L1222.1 884.8H377.9z" fill="#AAAE9D" opacity="0.7"/><rect x="480" y="430" width="640" height="170" rx="10" fill="#EFE7D6"/><rect x="448" y="500" width="704" height="100" rx="8" fill="#DDD2BC"/><ellipse cx="800" cy="608" rx="384" ry="10" fill="#000" opacity="0.14"/><rect width="1600" height="1000" fill="url(#rows)" opacity="0.5"/>
+<rect width="1600" height="1000" filter="url(#g)" opacity="0.55"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1.5">
+<text x="1576" y="978" text-anchor="end" fill="#000" opacity="0.28">PLACEHOLDER · journal/choosing-a-rug</text>
+<text x="1575" y="977" text-anchor="end" fill="#fff" opacity="0.7">PLACEHOLDER · journal/choosing-a-rug</text>
+</g>
+</svg>
