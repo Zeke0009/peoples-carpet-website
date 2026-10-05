@@ -14,7 +14,7 @@ const ph = (src: string, alt: string): ImageAsset => ({ src, alt, placeholder: t
 
 export const images = {
   // Hero: full-screen carpet in an interior (recommended 2400 × 1350 or larger, landscape).
-  hero: ph("/images/hero/hero-01.svg", "A handmade carpet in a contemporary living space"),
+  hero: { src: "/images/hero/hero-01.jpg", alt: "Handmade carpets on display" },
   // Optional hero video (short, muted, compressed). Leave empty to use the image only.
   heroVideo: "" as string,
 

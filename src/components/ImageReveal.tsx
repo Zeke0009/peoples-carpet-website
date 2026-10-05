@@ -23,7 +23,7 @@ export function ImageReveal({
   return (
     <motion.div
       data-reveal
-      className={cn("relative overflow-hidden bg-sand", ratio, className)}
+      className={cn("relative overflow-hidden bg-ivory", ratio, className)}
       initial={reduce ? false : { clipPath: "inset(0 0 100% 0)" }}
       whileInView={{ clipPath: "inset(0 0 0% 0)" }}
       viewport={{ once: true, margin: "0px 0px -8% 0px" }}

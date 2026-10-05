@@ -24,8 +24,8 @@ export function Frame({
   position?: string;
 }) {
   return (
-    <div className={cn("relative overflow-hidden bg-sand", ratio, zoom && "img-zoom", className)}>
-      <Image src={image.src} alt={image.alt} fill sizes={sizes} priority={priority} className={cn("object-cover", position)} />
+    <div className={cn("relative overflow-hidden bg-ivory", ratio, zoom && "img-zoom", className)}>
+      <Image src={image.src} alt={image.alt} fill sizes={sizes} priority={priority} className={cn("object-contain", position)} />
     </div>
   );
 }

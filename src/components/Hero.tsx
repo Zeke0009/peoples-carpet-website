@@ -21,7 +21,7 @@ export function Hero({ image, video }: { image: ImageAsset; video?: string }) {
         )}
       </div>
       {/* Flat scrim keeps the type legible without altering the carpet's colour beyond a light dim. */}
-      <div className="absolute inset-0 -z-10 bg-charcoal/40" aria-hidden="true" />
+      <div className="absolute inset-0 -z-10 bg-charcoal/65" aria-hidden="true" />
 
       <Container className="pb-24 pt-32 md:pb-28">
         <h1 className="t-hero max-w-[16ch] md:max-w-none">

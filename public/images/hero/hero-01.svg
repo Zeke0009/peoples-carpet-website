@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1125" width="2000" height="1125" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Placeholder image">
-<defs><filter id="g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4" result="n"/><feColorMatrix in="n" type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.22"/></feComponentTransfer></filter><pattern id="rows" width="14" height="10" patternUnits="userSpaceOnUse"><rect y="8.5" width="14" height="1.5" fill="#000" opacity="0.06"/></pattern></defs>
-<rect width="2000" height="1125" fill="#A79A80"/><rect y="675" width="2000" height="450" fill="#CFC2A8"/><rect x="160" y="112.5" width="400" height="472.5" fill="#fff" opacity="0.55"/><path d="M160 585L760 1012.5L1000 1012.5L560 585z" fill="#fff" opacity="0.14"/><path d="M428.8 756H1571.2L1680 1071H320z" fill="#7C5A47"/><path d="M494.1 787.5H1505.9L1603.8 1039.5H396.2z" fill="#B08A72" opacity="0.85"/><path d="M602.9 831.6H1397.1L1527.7 995.4H472.3z" fill="#C7A891" opacity="0.7"/><rect x="600" y="483.8" width="800" height="191.3" rx="10" fill="#EFE7D6"/><rect x="560" y="562.5" width="880" height="112.5" rx="8" fill="#DDD2BC"/><ellipse cx="1000" cy="683" rx="480" ry="10" fill="#000" opacity="0.14"/><rect width="2000" height="1125" fill="url(#rows)" opacity="0.5"/>
-<rect width="2000" height="1125" filter="url(#g)" opacity="0.55"/>
-<g font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="1.5">
-<text x="1976" y="1103" text-anchor="end" fill="#000" opacity="0.28">PLACEHOLDER · hero/hero-01</text>
-<text x="1975" y="1102" text-anchor="end" fill="#fff" opacity="0.7">PLACEHOLDER · hero/hero-01</text>
-</g>
-</svg>
