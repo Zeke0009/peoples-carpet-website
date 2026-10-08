@@ -5,12 +5,12 @@ import { ImageReveal } from "@/components/ImageReveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { TextLink, Button } from "@/components/Button";
 import { HorizontalScroller } from "@/components/HorizontalScroller";
-import { CollectionCard } from "@/components/CollectionCard";
+import { ProductCard } from "@/components/ProductCard";
 import { CraftSection } from "@/components/CraftSection";
 import { ProcessSummary } from "@/components/ProcessSection";
 import { JournalCard } from "@/components/JournalCard";
 import { CTASection } from "@/components/CTASection";
-import { categories } from "@/data/collections";
+import { products } from "@/data/products";
 import { processSteps } from "@/data/process";
 import { articles } from "@/data/journal";
 import { images } from "@/data/images";
@@ -81,11 +81,11 @@ export default function HomePage() {
           </div>
         </Container>
         <HorizontalScroller label="Collections">
-          {categories.map((c) => (
-            <div key={c.id} className="w-[78vw] max-w-[440px] shrink-0 snap-start sm:w-[46vw] lg:w-[30vw] xl:w-[26vw]">
-              <CollectionCard category={c} sizes="(min-width:1280px) 26vw, (min-width:1024px) 30vw, (min-width:640px) 46vw, 78vw" />
+          {(products.some((p) => p.featured) ? products.filter((p) => p.featured) : products.slice(0, 8)).map((p) => (
+            <div key={p.slug} className="w-[78vw] max-w-[440px] shrink-0 snap-start sm:w-[30vw] xl:w-[26vw]">
+            <ProductCard product={p} />
             </div>
-          ))}
+            ))}
         </HorizontalScroller>
       </section>
 

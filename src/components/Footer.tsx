@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { footerNav, site } from "@/data/site";
+import { footerNav, site, whatsappContacts, whatsappUrlFor } from "@/data/site";
 import { Container } from "./Container";
-
+import Image from "next/image";
 export function Footer() {
   const social = [
     { label: "Instagram", href: site.social.instagram },
@@ -13,7 +13,12 @@ export function Footer() {
       <Container className="py-20 md:py-28">
         <div className="grid gap-16 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-6">
-            <p className="text-xs font-medium uppercase tracking-wordmark">{site.name}</p>
+           <div className="flex flex-col items-start gap-2.5">
+  <span className="relative h-20 w-20 shrink-0">
+    <Image src="/images/logo.png" alt="" fill className="object-contain" />
+  </span>
+  <span className="text-xs font-medium uppercase tracking-wordmark">{site.name}</span>
+</div>
             <p className="mt-8 max-w-md font-display text-[2rem] leading-[1.15] text-sand md:text-4xl">
               Handmade carpets.
               <br />
@@ -47,11 +52,13 @@ export function Footer() {
                   {site.email}
                 </a>
               </p>
-              <p className="mt-2">
-                <a href={site.phoneHref}>
-                  {site.phone}
-                </a>
-              </p>
+              {whatsappContacts.map((c) => (
+                <p key={c.number} className="mt-2">
+                  <a href={whatsappUrlFor(c.number ?? site.whatsappNumber)} target="_blank" rel="noopener noreferrer">
+                    {c.value}
+                  </a>
+                </p>
+              ))}
             </address>
             {social.length > 0 && (
               <ul className="mt-8 flex gap-6">

@@ -1,6 +1,7 @@
 import { ContactButtons } from "./ContactButtons";
 import { Container } from "./Container";
 import { Reveal } from "./Reveal";
+import { whatsappContacts } from "@/data/site";
 
 export function CTASection({
   title = "Let\u2019s create something distinctive.",
@@ -20,7 +21,7 @@ export function CTASection({
             </h2>
             <p className="mt-8 max-w-[44ch] text-charcoal/80">{text}</p>
           </div>
-          <ContactButtons className="lg:col-span-4 lg:col-start-9" />
+          <ContactButtons waContacts={whatsappContacts} className="lg:col-span-4 lg:col-start-9" />
         </Reveal>
       </Container>
     </section>

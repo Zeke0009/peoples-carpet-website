@@ -5,7 +5,7 @@ import { ContactButtons } from "@/components/ContactButtons";
 import { Reveal } from "@/components/Reveal";
 import { JsonLd } from "@/components/JsonLd";
 import { images } from "@/data/images";
-import { site } from "@/data/site";
+import { site, whatsappContacts } from "@/data/site";
 import { buildMetadata, localBusinessJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
@@ -29,7 +29,7 @@ export default function ContactPage() {
         <Container>
           <div className="grid gap-16 lg:grid-cols-12 lg:gap-16">
             <Reveal className="lg:col-span-5">
-              <ContactButtons />
+              <ContactButtons waContacts={whatsappContacts} />
 
               <div className="mt-14">
                 <h2 className="label text-ink-soft">{site.name}</h2>

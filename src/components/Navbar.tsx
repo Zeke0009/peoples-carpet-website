@@ -7,6 +7,7 @@ import { Menu } from "lucide-react";
 import { mainNav, site } from "@/data/site";
 import { cn } from "@/lib/utils";
 import { MobileMenu } from "./MobileMenu";
+import Image from "next/image";
 
 export function Navbar() {
   const pathname = usePathname();
@@ -45,9 +46,12 @@ export function Navbar() {
         )}
       >
         <div className="mx-auto flex h-full max-w-page items-center justify-between px-5 sm:px-8 lg:px-14">
-          <Link href="/" className="text-[11px] font-medium uppercase tracking-wordmark sm:text-xs" aria-label={`${site.name}, home`}>
-            {site.name}
-          </Link>
+        <Link href="/" className="flex items-center gap-2.5" aria-label={`${site.name}, home`}>
+  <span className="relative h-16 w-16 shrink-0">
+    <Image src="/images/logo.png" alt="" fill className="object-contain" />
+  </span>
+  <span className="text-[11px] font-medium uppercase tracking-wordmark sm:text-xs">{site.name}</span>
+</Link>
 
           <nav aria-label="Primary" className="hidden xl:block">
             <ul className="flex items-center gap-10">

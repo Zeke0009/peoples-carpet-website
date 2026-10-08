@@ -83,3 +83,12 @@ export const mainNav = [
 ] as const;
 
 export const footerNav = [...mainNav.filter((n) => n.href !== "/"), { label: "Contact", href: "/contact" }] as const;
+
+export const whatsappContacts = [
+  { label: "WhatsApp", value: site.phone, number: site.whatsappNumber },
+  { label: "WhatsApp", value: "+91 98392 97161", number: "919839297161" },
+  { label: "WhatsApp", value: "+91 99840 85192", number: "919984085192" },
+];
+
+export const whatsappUrlFor = (number: string, text = "Hello, I would like to discuss a carpet project.") =>
+  `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
