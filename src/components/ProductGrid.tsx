@@ -18,7 +18,7 @@ export function ProductGrid({ products }: { products: Product[] }) {
     );
   }
   return (
-    <ul className="grid gap-x-8 gap-y-16 sm:grid-cols-2 lg:grid-cols-3 lg:[&>li:nth-child(3n+2)]:mt-24">
+    <ul className="grid gap-x-8 gap-y-16 sm:grid-cols-2 lg:grid-cols-3">
       {products.map((p) => (
         <li key={p.slug}>
           <ProductCard product={p} />

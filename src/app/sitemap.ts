@@ -7,7 +7,7 @@ import { articles } from "@/data/journal";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["", "/about", "/collections", "/carpet-types", "/craft", "/custom", "/projects", "/journal", "/contact"];
+  const pages = ["", "/about", "/collections", "/carpet-types", "/craft", "/custom", "/journal", "/contact"];
   return [
     ...pages.map((p) => ({ url: `${site.url}${p}`, changeFrequency: "monthly" as const, priority: p === "" ? 1 : 0.7 })),
     ...products.filter((p) => !p.placeholder).map((p) => ({ url: `${site.url}/collections/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.6 })),

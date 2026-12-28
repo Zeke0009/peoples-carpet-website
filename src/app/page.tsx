@@ -164,26 +164,6 @@ export default function HomePage() {
         </Container>
       </section>
 
-      {/* Projects */}
-      <section aria-labelledby="projects-title" className="py-24 md:py-40">
-        <Container>
-          <div className="grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-8">
-            <Reveal className="lg:col-span-4">
-              <h2 id="projects-title" className="t-h2">
-                Selected projects
-              </h2>
-              <p className="mt-7 text-ink-soft">Project information coming soon.</p>
-              <p className="mt-8">
-                <TextLink href="/projects">Project categories</TextLink>
-              </p>
-            </Reveal>
-            <div className="lg:col-span-7 lg:col-start-6">
-              <ImageReveal image={images.projects["custom-projects"]} ratio="aspect-[16/11]" sizes="(min-width:1024px) 58vw, 100vw" />
-            </div>
-          </div>
-        </Container>
-      </section>
-
       {/* Origin */}
       <section aria-labelledby="origin-title" className="overflow-hidden bg-sand/60 py-24 md:py-40">
         <Container>

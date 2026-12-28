@@ -38,7 +38,7 @@ export const site = {
   },
   // Footer social links render only when an official URL is provided (see .env.example).
   social: {
-    instagram: process.env.NEXT_PUBLIC_INSTAGRAM_URL || "",
+    instagram: "https://www.instagram.com/peoplescarpet/",
     linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL || "",
   },
   // Map pin, in order of precision:
@@ -78,16 +78,15 @@ export const mainNav = [
   { label: "Collections", href: "/collections" },
   { label: "Craft", href: "/craft" },
   { label: "Custom", href: "/custom" },
-  { label: "Projects", href: "/projects" },
   { label: "Journal", href: "/journal" },
 ] as const;
 
 export const footerNav = [...mainNav.filter((n) => n.href !== "/"), { label: "Contact", href: "/contact" }] as const;
 
 export const whatsappContacts = [
-  { label: "WhatsApp", value: site.phone, number: site.whatsappNumber },
-  { label: "WhatsApp", value: "+91 98392 97161", number: "919839297161" },
-  { label: "WhatsApp", value: "+91 99840 85192", number: "919984085192" },
+  { name: "Iftekhar Javed Ansari", value: site.phone, number: site.whatsappNumber, photo: "/images/team/face-iftekhar.jpg" },
+  { name: "Ishtiaque Alam Ansari", value: "+91 98392 97161", number: "919839297161", photo: "/images/team/face-ishtiaque.jpg" },
+  { name: "Ajaz Ahmad Ansari", value: "+91 99840 85192", number: "919984085192", photo: "/images/team/face-ajaz.jpg" },
 ];
 
 export const whatsappUrlFor = (number: string, text = "Hello, I would like to discuss a carpet project.") =>

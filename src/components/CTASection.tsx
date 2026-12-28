@@ -21,7 +21,7 @@ export function CTASection({
             </h2>
             <p className="mt-8 max-w-[44ch] text-charcoal/80">{text}</p>
           </div>
-          <ContactButtons waContacts={whatsappContacts} className="lg:col-span-4 lg:col-start-9" />
+          <ContactButtons waContacts={whatsappContacts} className="lg:col-span-5 lg:col-start-8" />
         </Reveal>
       </Container>
     </section>

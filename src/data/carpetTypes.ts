@@ -70,17 +70,6 @@ export const carpetTypes: CarpetType[] = [
     image: images.types.tibetan,
   },
   {
-    id: "tufted",
-    name: "Tufted",
-    summary: "Yarn inserted into a backing, in cut or loop pile.",
-    construction:
-      "Yarn is inserted into a primary backing to form cut or loop pile, which is then secured with a secondary layer.",
-    characteristics: "Even surfaces, loop texture and consistent colour.",
-    materials: "Wool and other yarns. Confirmed for each project.",
-    applications: "Residential and contemporary interior settings. Scope is confirmed for each project.",
-    image: images.types.tufted,
-  },
-  {
     id: "decorative-rugs",
     name: "Decorative rugs",
     category: "decorative-rugs",
@@ -91,6 +80,19 @@ export const carpetTypes: CarpetType[] = [
     materials: "Depends on the construction and design.",
     applications: "Residential rooms and interior environments where a rug anchors the space.",
     image: images.types["decorative-rugs"],
+  },
+  {
+    id: "persian-inspired",
+    name: "Persian-inspired",
+    category: "persian-inspired",
+    summary: "Traditional Persian design, interpreted in different constructions.",
+    construction:
+      "Persian-inspired carpets take their patterns from classical Persian design, such as medallions, borders and floral motifs. The same design language can be made in different constructions, so the pattern gives the look and the construction gives the feel.",
+    characteristics:
+      "Central medallions, framed borders and detailed floral or geometric motifs, in colours from traditional to softer, contemporary palettes.",
+    materials: "Wool and other yarns, chosen for the design. Confirmed for each project.",
+    applications: "Living rooms, dining rooms, hallways and classic or formal interiors.",
+    image: images.types["persian-inspired"],
   },
   {
     id: "shaggy-textured",
@@ -104,4 +106,5 @@ export const carpetTypes: CarpetType[] = [
     applications: "Bedrooms, lounges and quiet corners of a home.",
     image: images.types["shaggy-textured"],
   },
+
 ];

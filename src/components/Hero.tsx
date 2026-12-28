@@ -49,9 +49,19 @@ export function Hero({ image, video }: { image: ImageAsset; video?: string }) {
         </div>
 
         <div className="fade-in mt-10 hidden items-center justify-between border-t border-ivory/25 pt-5 text-[13px] text-ivory/85 md:flex" style={{ ["--d" as string]: "1.1s" }}>
-          <ul className="flex items-center gap-8">
-            {["Hand-knotted", "Hand-tufted", "Hand-woven", "Custom"].map((k) => (
-              <li key={k}>{k}</li>
+          <ul className="flex flex-wrap items-center gap-x-6 gap-y-2 lg:gap-x-8">
+            {[
+              { label: "Hand-knotted" },
+              { label: "Hand-tufted" },
+              { label: "Hand-woven" },
+              { label: "Hand loom", wide: true },
+              { label: "Tibetan", wide: true },
+              { label: "Persian", wide: true },
+              { label: "Custom" },
+            ].map((t) => (
+              <li key={t.label} className={t.wide ? "hidden xl:block" : undefined}>
+                {t.label}
+              </li>
             ))}
           </ul>
           <p>
