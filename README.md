@@ -101,5 +101,4 @@ email app directly.
 - Motion: one CSS-driven hero sequence, short fade-ups and image reveals (400–1000 ms), a plain fade between pages. All of it is disabled or reduced under `prefers-reduced-motion`.
 - The Custom page builder is an illustration of the visitor's choices. Its material, colour and construction options are conversation starters; availability is confirmed by the team. "Send this on WhatsApp" / "Send this by email" carry the chosen specification into the message automatically.
 - Optional hero video: set `heroVideo` in `src/data/images.ts` (short, muted, compressed). The image stays as poster and fallback, and the video is hidden for reduced-motion users.
-# peoples-carpet-website
-# peoples-carpet-website
+
