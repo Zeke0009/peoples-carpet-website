@@ -20,9 +20,9 @@ export const images = {
 
   heritage: ph("/images/craft/pexels-sena-senol-748456519-22942806.jpg", "Detail of a hand-knotted carpet with a central medallion"),
   storyKnotted: ph("/images/craft/20220806_122746_03.jpg 2.jpeg", "Close-up of hand-knotted wool showing individual knots"),
-  materialEditorial: ph("/images/craft/Handcrafted Flowing Green Wool Rug.png", "Extreme close-up of carpet pile and wool texture"),
+  materialEditorial: ph("/images/craft/Handcrafted Flowing Green Wool Rug.jpg", "Extreme close-up of carpet pile and wool texture"),
   customEditorial: ph("/images/craft/pexels-yasin-onus-520099596-34432627.jpg", "A custom hand-tufted carpet with sculpted colour fields"),
-  origin: ph("/images/craft/Patterned Rug in the Living Room.png", "A carpet placed in a sophisticated interior"),
+  origin: ph("/images/craft/Patterned Rug in the Living Room.jpg", "A carpet placed in a sophisticated interior"),
   artisan: ph("/images/craft/IMG_6397 5.jpeg", "Artisan hands working on a carpet"),
 
   // Craft page: three square photos. Replace each file name with your own photo in public/images/craft/.
@@ -50,8 +50,8 @@ export const images = {
     "hand-loom": ph("/images/types/PCC - 08116 -HAND LOOM - MATERIAL -WOOL,& TENCEL.jpg", "Hand-loom carpet with tonal woven bands"),
     tibetan: ph("/images/types/PCC -05427 -5-25 TIBETAN - HAND SPUN WOOL - LOOP & CUT TEXTURE.jpg", "Tibetan-style carpet with a bold central medallion"),
     tufted: ph("/images/types/tufted.svg", "Tufted carpet with loop texture"),
-    "decorative-rugs": ph("/images/types/Decorative Rug - 3.png", "Decorative rug with a geometric pattern"),
-    "persian-inspired": ph("/images/types/DSC07474a-Photoroom.png", "Persian-inspired carpet with a central medallion"),
+    "decorative-rugs": ph("/images/types/Decorative Rug - 3.jpg", "Decorative rug with a geometric pattern"),
+    "persian-inspired": ph("/images/types/DSC07474a-Photoroom.jpg", "Persian-inspired carpet with a central medallion"),
     "shaggy-textured": ph("/images/types/DSC04834.JPG", "Shaggy carpet with high pile"),
   },
 
