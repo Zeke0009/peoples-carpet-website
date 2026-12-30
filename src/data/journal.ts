@@ -24,7 +24,7 @@ export const articles: JournalArticle[] = [
     slug: "understanding-hand-knotted-carpets",
     category: "Craft",
     excerpt: "How a hand-knotted carpet is built, and why the construction shapes the way it looks.",
-    image: { src: "/images/journal/Pcc - 8220.jpeg", alt: "What the photo shows" },
+    image: { src: "/images/journal/Pcc - 8220.webp", alt: "What the photo shows" },
     body: [
       { type: "p", text: "A hand-knotted carpet is made on a loom. Individual knots of yarn are tied by hand around the vertical warp threads, and after each row of knots, weft threads are passed through to hold the row in place. The process repeats, row after row, until the design is complete." },
       { type: "h2", text: "Where the pattern comes from" },
@@ -39,7 +39,7 @@ export const articles: JournalArticle[] = [
     slug: "hand-tufted-vs-hand-woven",
     category: "Craft",
     excerpt: "Two constructions, two different surfaces. A short guide to telling them apart.",
-    image: { src: "/images/journal/PCC 08801 HAND TUFTED CARPET MATERIAL 10 COUNT WOOL SPICE DYING.jpg", alt: "What the photo shows" },
+    image: { src: "/images/journal/PCC 08801 HAND TUFTED CARPET MATERIAL 10 COUNT WOOL SPICE DYING.webp", alt: "What the photo shows" },
     body: [
       { type: "p", text: "Hand-tufted and hand-woven carpets can sit side by side in the same interior, but they are made in different ways and they look and feel different underfoot." },
       { type: "h2", text: "Hand-tufted" },
@@ -55,7 +55,7 @@ export const articles: JournalArticle[] = [
     slug: "carpet-making-heritage-of-bhadohi",
     category: "Bhadohi",
     excerpt: "A short introduction to the region where Peoples Carpet Corporation has worked since 1972.",
-    image: { src: "/images/journal/IMG_6392.jpeg", alt: "What the photo shows" },
+    image: { src: "/images/journal/IMG_6392.webp", alt: "What the photo shows" },
     body: [
       { type: "p", text: "Bhadohi, in eastern Uttar Pradesh, is one of India's important carpet-producing regions. Handmade carpets have long been associated with the area, and the craft continues to shape its identity." },
       { type: "p", text: "Carpet-making brings together many skills, from preparing and dyeing yarn to knotting, tufting or weaving, and finishing the completed piece. Each stage affects the character of the final carpet." },
@@ -68,7 +68,7 @@ export const articles: JournalArticle[] = [
     slug: "choosing-the-right-rug-for-a-space",
     category: "Interiors",
     excerpt: "Five questions to ask before you choose size, construction and colour.",
-    image: { src: "/images/journal/PCC - 02852 HANDLOOM LORIBUF - WOOL.jpeg", alt: "What the photo shows" },
+    image: { src: "/images/journal/PCC - 02852 HANDLOOM LORIBUF - WOOL.webp", alt: "What the photo shows" },
     body: [
       { type: "p", text: "A rug does more than cover the floor. It sets the scale of a room, connects furniture and adds texture. A few questions will narrow the choice quickly." },
       { type: "h2", text: "How large should it be?" },
@@ -84,7 +84,7 @@ export const articles: JournalArticle[] = [
     slug: "understanding-wool-carpet-texture",
     category: "Materials",
     excerpt: "Pile height, yarn and finish: the elements that make up the feel of a carpet.",
-    image: { src: "/images/journal/PCC -05427 -5-25 TIBETAN - HAND SPUN WOOL - LOOP & CUT TEXTURE.jpg", alt: "What the photo shows" },
+    image: { src: "/images/journal/PCC -05427 -5-25 TIBETAN - HAND SPUN WOOL - LOOP & CUT TEXTURE.webp", alt: "What the photo shows" },
     body: [
       { type: "p", text: "Texture is what you notice first when you touch a carpet, and it is the result of several decisions made together." },
       { type: "h2", text: "Pile height" },
@@ -100,7 +100,7 @@ export const articles: JournalArticle[] = [
     slug: "your-article-title",
     category: "Carpet Fair",
     excerpt: "A glimpse of our participation at Carpet Fair, trade fairs for carpets and floor coverings.",
-    image: { src: "/images/journal/IMG_8374.JPG", alt: "What the photo shows" },
+    image: { src: "/images/journal/IMG_8374.webp", alt: "What the photo shows" },
     body: [
       { type: "h2", text: "A memorable exhibition celebrating design, quality, and the rich heritage of carpet making." },
       { type: "p", text: "Our exhibition space showcased an extensive collection of beautifully crafted carpets and rugs, featuring a variety of designs, textures, colours, and traditional patterns. From contemporary styles to timeless classics, the display reflected the creativity, craftsmanship, and diversity of the carpet industry." },

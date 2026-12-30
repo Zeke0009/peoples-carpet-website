@@ -14,45 +14,45 @@ const ph = (src: string, alt: string): ImageAsset => ({ src, alt, placeholder: t
 
 export const images = {
   // Hero: full-screen carpet in an interior (recommended 2400 × 1350 or larger, landscape).
-  hero: { src: "/images/hero/hero-01.jpg", alt: "Handmade carpets on display" },
+  hero: { src: "/images/hero/hero-01.webp", alt: "Handmade carpets on display" },
   // Optional hero video (short, muted, compressed). Leave empty to use the image only.
   heroVideo: "" as string,
 
-  heritage: ph("/images/craft/pexels-sena-senol-748456519-22942806.jpg", "Detail of a hand-knotted carpet with a central medallion"),
-  storyKnotted: ph("/images/craft/20220806_122746_03.jpg 2.jpeg", "Close-up of hand-knotted wool showing individual knots"),
-  materialEditorial: ph("/images/craft/Handcrafted Flowing Green Wool Rug.jpg", "Extreme close-up of carpet pile and wool texture"),
-  customEditorial: ph("/images/craft/pexels-yasin-onus-520099596-34432627.jpg", "A custom hand-tufted carpet with sculpted colour fields"),
-  origin: ph("/images/craft/Patterned Rug in the Living Room.jpg", "A carpet placed in a sophisticated interior"),
-  artisan: ph("/images/craft/IMG_6397 5.jpeg", "Artisan hands working on a carpet"),
+  heritage: ph("/images/craft/pexels-sena-senol-748456519-22942806.webp", "Detail of a hand-knotted carpet with a central medallion"),
+  storyKnotted: ph("/images/craft/20220806_122746_03.jpg 2.webp", "Close-up of hand-knotted wool showing individual knots"),
+  materialEditorial: ph("/images/craft/Handcrafted Flowing Green Wool Rug.webp", "Extreme close-up of carpet pile and wool texture"),
+  customEditorial: ph("/images/craft/pexels-yasin-onus-520099596-34432627.webp", "A custom hand-tufted carpet with sculpted colour fields"),
+  origin: ph("/images/craft/Patterned Rug in the Living Room.webp", "A carpet placed in a sophisticated interior"),
+  artisan: ph("/images/craft/IMG_6397 5.webp", "Artisan hands working on a carpet"),
 
   // Craft page: three square photos. Replace each file name with your own photo in public/images/craft/.
   // `caption` is optional: leave it as "" to show no text under the photo.
   artisans: [
-    { caption: "", image: { src: "/images/craft/IMG_6397 5.jpeg", alt: "Artisan hands working on a carpet" } },
-    { caption: "", image: { src: "/images/craft/IMG_63921.jpeg", alt: "Artisans at work" } },
-    { caption: "", image: { src: "/images/craft/IMG_6394.jpeg", alt: "Artisans at work" } },
+    { caption: "", image: { src: "/images/craft/IMG_6397 5.webp", alt: "Artisan hands working on a carpet" } },
+    { caption: "", image: { src: "/images/craft/IMG_63921.webp", alt: "Artisans at work" } },
+    { caption: "", image: { src: "/images/craft/IMG_6394.webp", alt: "Artisans at work" } },
   ],
 
   process: {
-    material: ph("/images/craft/IMG_6316.jpeg", "Wool yarn and pile texture in close-up"),
-    design: ph("/images/craft/E60C05D8-84B5-474B-A16C-88D758D5CF0F_1_201_a.jpeg", "Carpet design development showing pattern and colour"),
-    construction: ph("/images/craft/IMG_6392.jpeg", "Carpet construction showing knots on the loom"),
-    craft: ph("/images/craft/20220810_1301111.jpg.jpeg", "Skilled hands weaving a carpet"),
-    finishing: ph("/images/craft/IMG_6493.jpeg", "Carpet fringe and finished edge"),
+    material: ph("/images/craft/IMG_6316.webp", "Wool yarn and pile texture in close-up"),
+    design: ph("/images/craft/E60C05D8-84B5-474B-A16C-88D758D5CF0F_1_201_a.webp", "Carpet design development showing pattern and colour"),
+    construction: ph("/images/craft/IMG_6392.webp", "Carpet construction showing knots on the loom"),
+    craft: ph("/images/craft/20220810_1301111.jpg.webp", "Skilled hands weaving a carpet"),
+    finishing: ph("/images/craft/IMG_6493.webp", "Carpet fringe and finished edge"),
   },
 
   
 
   types: {
-    "hand-knotted": ph("/images/types/Pcc - 8220.jpeg", "Hand-knotted carpet detail"),
-    "hand-tufted": ph("/images/types/PCC -008728 HAND TUFTED CARPET MATERIAL 10 COUNT WOOL SPICE DYING.jpg", "Hand-tufted carpet with sculpted surface"),
-    "hand-woven": ph("/images/types/PCC - 04641 Hand Woven - Multi Red.jpg", "Hand-woven carpet with flat woven structure"),
-    "hand-loom": ph("/images/types/PCC - 08116 -HAND LOOM - MATERIAL -WOOL,& TENCEL.jpg", "Hand-loom carpet with tonal woven bands"),
-    tibetan: ph("/images/types/PCC -05427 -5-25 TIBETAN - HAND SPUN WOOL - LOOP & CUT TEXTURE.jpg", "Tibetan-style carpet with a bold central medallion"),
+    "hand-knotted": ph("/images/types/Pcc - 8220.webp", "Hand-knotted carpet detail"),
+    "hand-tufted": ph("/images/types/PCC -008728 HAND TUFTED CARPET MATERIAL 10 COUNT WOOL SPICE DYING.webp", "Hand-tufted carpet with sculpted surface"),
+    "hand-woven": ph("/images/types/PCC - 04641 Hand Woven - Multi Red.webp", "Hand-woven carpet with flat woven structure"),
+    "hand-loom": ph("/images/types/PCC - 08116 -HAND LOOM - MATERIAL -WOOL,& TENCEL.webp", "Hand-loom carpet with tonal woven bands"),
+    tibetan: ph("/images/types/PCC -05427 -5-25 TIBETAN - HAND SPUN WOOL - LOOP & CUT TEXTURE.webp", "Tibetan-style carpet with a bold central medallion"),
     tufted: ph("/images/types/tufted.svg", "Tufted carpet with loop texture"),
     "decorative-rugs": ph("/images/types/Decorative Rug - 3.webp", "Decorative rug with a geometric pattern"),
-    "persian-inspired": ph("/images/types/DSC07474a-Photoroom.jpg", "Persian-inspired carpet with a central medallion"),
-    "shaggy-textured": ph("/images/types/DSC04834.JPG", "Shaggy carpet with high pile"),
+    "persian-inspired": ph("/images/types/DSC07474a-Photoroom.webp", "Persian-inspired carpet with a central medallion"),
+    "shaggy-textured": ph("/images/types/DSC04834.webp", "Shaggy carpet with high pile"),
   },
 
 

@@ -49,7 +49,7 @@ export const products: Product[] = [
   pile: "Zero Pile",
   description: "A traditional carpet with floral and geometric motifs in olive green and soft yellow tones.Crafted in Bhadohi using traditional carpet-making techniques.",
   images: [
-    { src: "/images/products/Pcc - 8220.jpg", alt: "Olive Green hand-knotted carpet, full view" },
+    { src: "/images/products/Pcc - 8220.webp", alt: "Olive Green hand-knotted carpet, full view" },
   ],
   featured: true,
   tags: ["hand-knotted", "Olive Green"],
@@ -66,7 +66,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A hand-knotted carpet with intricate geometric patterns in ivory and charcoal grey. Crafted from hand-spun wool using traditional knotting techniques.",
   images: [
-    { src: "/images/products/PCC  - 06895-  5-18-Hand Knotted- Hand Spun Wool high  Low.jpg", alt: "Charcoal grey & ivory hand-knotted carpet, full view" },
+    { src: "/images/products/PCC  - 06895-  5-18-Hand Knotted- Hand Spun Wool high  Low.webp", alt: "Charcoal grey & ivory hand-knotted carpet, full view" },
   ],
   featured: true,
   tags: ["hand-knotted", "charcoal grey", "ivory"],
@@ -83,7 +83,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A hand-tufted carpet with delicate floral motifs in soft blue, green, beige, and earthy brown tones. Crafted from wool with a light, elegant palette and natural botanical detailing.",
   images: [
-    { src: "/images/products/PCC -008728 HAND TUFTED CARPET MATERIAL 10 COUNT WOOL SPICE DYING.jpg", alt: "Beige, ivory, blue, brown hand-tufted carpet, full view" },
+    { src: "/images/products/PCC -008728 HAND TUFTED CARPET MATERIAL 10 COUNT WOOL SPICE DYING.webp", alt: "Beige, ivory, blue, brown hand-tufted carpet, full view" },
     { src: "/images/products/DSC08263.JPG", alt: "Close-up of the carpet's pile and colour" },
   ],
   featured: true,
@@ -101,7 +101,7 @@ export const products: Product[] = [
   pile: "Loops",
   description: "A hand-tufted carpet with traditional geometric motifs in rust, ivory, and light blue tones. Crafted from wool using spice-dyed colors for a warm, vintage character.",
   images: [
-    { src: "/images/products/PCC 08801 HAND TUFTED CARPET MATERIAL 10 COUNT WOOL SPICE DYING.jpg", alt: "Rust, ivory, and livory tones hand-tufted carpet, full view" },
+    { src: "/images/products/PCC 08801 HAND TUFTED CARPET MATERIAL 10 COUNT WOOL SPICE DYING.webp", alt: "Rust, ivory, and livory tones hand-tufted carpet, full view" },
     { src: "/images/products/DSC08274.JPG", alt: "Rust, ivory, and light blue tones hand-tufted carpet, full view" },
   ],
   featured: true,
@@ -120,7 +120,7 @@ export const products: Product[] = [
   pile: "14 mm",
   description: "A hand-loomed carpet in a rich blue tone with a subtle, textured surface. Crafted from wool and Tencel for a soft, contemporary finish.",
   images: [
-    { src: "/images/products/PCC - 08116 -HAND LOOM - MATERIAL -WOOL,& TENCEL.jpg", alt: "Rich blue tone hand-loom carpet, full view" },
+    { src: "/images/products/PCC - 08116 -HAND LOOM - MATERIAL -WOOL,& TENCEL.webp", alt: "Rich blue tone hand-loom carpet, full view" },
     { src: "/images/products/PCC - 08116 -HAND LOOM - MATERIAL -WOOL,& TENCEL.CLOSE UP CORNER.webp", alt: "Close-up of the carpet's pile and loom" },
   ],
   featured: true,
@@ -138,7 +138,7 @@ export const products: Product[] = [
   pile: "14 mm",
   description: "A hand-loomed carpet in a rich green tone with a subtle, textured surface. Crafted from wool and Tencel for a soft, contemporary finish.",
   images: [
-    { src: "/images/products/PCC - 07906- Hand Loom - Bamboo Silk- Ombre Blue (17).jpg", alt: "Rich blue tone hand-loom carpet, full view" },
+    { src: "/images/products/PCC - 07906- Hand Loom - Bamboo Silk- Ombre Blue (17).webp", alt: "Rich blue tone hand-loom carpet, full view" },
     { src: "/images/products/PCC - 07906- Hand Loom - Bamboo Silk- Ombre Blue (18).webp", alt: "Close-up of the carpet's pile and loom" },
   ],
   featured: true,
@@ -156,7 +156,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A hand-loomed wool carpet in warm rust and terracotta tones with subtle tribal motifs. Features small animal and botanical motifs with delicate horizontal dotted details.",
   images: [
-    { src: "/images/products/PCC - 02852 HANDLOOM LORIBUF - WOOL.jpg", alt: "Rust  hand-loom carpet, full view" },
+    { src: "/images/products/PCC - 02852 HANDLOOM LORIBUF - WOOL.webp", alt: "Rust  hand-loom carpet, full view" },
   ],
   featured: true,
   tags: ["hand-loom", "rust"],
@@ -173,7 +173,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A hand-knotted carpet with a simple gradient design in rich red, orange, and warm amber tones. Its subtle horizontal shading creates a warm, contemporary look.",
   images: [
-    { src: "/images/products/ARIZONA.jpg", alt: "Red,orange hand-loom carpet, full view" },
+    { src: "/images/products/ARIZONA.webp", alt: "Red,orange hand-loom carpet, full view" },
   ],
   featured: true,
   tags: ["hand-loom", "red","orange"],
@@ -191,7 +191,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A hand-knotted carpet with a traditional central medallion, in deep red and ivory. Developed in Bhadohi using traditional knotting techniques.",
   images: [
-    { src: "/images/products/PCC - 04641 Hand Woven - Multi Red.jpg", alt: "PCC - 04641 hand-woven carpet, full view" },
+    { src: "/images/products/PCC - 04641 Hand Woven - Multi Red.webp", alt: "PCC - 04641 hand-woven carpet, full view" },
   ],
   featured: true,
   tags: ["hand-knotted", "red"],
@@ -208,7 +208,7 @@ export const products: Product[] = [
   pile: "Zero Pile",
   description: "A contemporary carpet featuring bold geometric blocks in taupe, charcoal, beige, and soft grey tones. Its clean angular design creates a modern, minimalist look.",
   images: [
-    { src: "/images/products/PCC -02347 TOFINO 2 SAMPLE TAUPE.jpg", alt: "Geometric block hand-woven carpet, full view" }
+    { src: "/images/products/PCC -02347 TOFINO 2 SAMPLE TAUPE.webp", alt: "Geometric block hand-woven carpet, full view" }
   ],
   featured: true,
   tags: ["hand-woven", "Brown"],
@@ -225,7 +225,7 @@ export const products: Product[] = [
   pile: "Zero Pile",
   description: "A hand-woven wool dhurry featuring a repeating geometric cube pattern in Beige and navy blue.Its clean lines and contrasting borders create a modern, structured look.",
   images: [
-    { src: "/images/products/PCC  - 08235 Hand Woven Dhurry Wool.jpg", alt: "Geometric cube pattern hand-woven carpet, full view" },
+    { src: "/images/products/PCC  - 08235 Hand Woven Dhurry Wool.webp", alt: "Geometric cube pattern hand-woven carpet, full view" },
   ],
   featured: true,
   tags: ["hand-knotted", "Beige"],
@@ -242,7 +242,7 @@ export const products: Product[] = [
   pile: "Zero Pile",
   description: "A hand-woven natural wool dhurry featuring a subtle repeating cube pattern in soft grey and charcoal tones.Its muted palette and geometric design create a clean, contemporary look.",
   images: [
-    { src: "/images/products/PCC  - 08210 Hand Woven Dhurry  Natural Wool.jpg", alt: "natural wool dhurry hand-woven carpet, full view" },
+    { src: "/images/products/PCC  - 08210 Hand Woven Dhurry  Natural Wool.webp", alt: "natural wool dhurry hand-woven carpet, full view" },
   ],
   featured: true,
   tags: ["hand-woven", "grey"],
@@ -259,7 +259,7 @@ export const products: Product[] = [
   pile: "High Low Texture",
   description: "A hand-knotted Tibetan carpet with an abstract linear pattern in soft ivory and light grey tones.Crafted from hand-spun wool with a distinctive loop-and-cut texture.",
   images: [
-    { src: "/images/products/PCC -05427 -5-25 TIBETAN - HAND SPUN WOOL - LOOP & CUT TEXTURE.jpg", alt: "abstract linear pattern tibetan carpet, full view" },
+    { src: "/images/products/PCC -05427 -5-25 TIBETAN - HAND SPUN WOOL - LOOP & CUT TEXTURE.webp", alt: "abstract linear pattern tibetan carpet, full view" },
     { src: "/images/products/PCC -05427 -5-25 TIBETAN - HAND SPUN WOOL - LOOP & CUT TEXTURE CLOSE UP.webp", alt: "Close-up of the carpet's pile" },
   ],
   featured: true,
@@ -277,7 +277,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A hand-knotted Tibetan carpet with an abstract linear pattern in soft ivory and beige tones. Crafted from hand-spun wool with a textured loop-and-cut finish.",
   images: [
-    { src: "/images/products/PCC -05433 - 5-25- TIBETAN -  HAND SPUN WOOL LOOP & CUT - TEXTURE.jpg", alt: "Beige & ivory tibetan carpet, full view" },
+    { src: "/images/products/PCC -05433 - 5-25- TIBETAN -  HAND SPUN WOOL LOOP & CUT - TEXTURE.webp", alt: "Beige & ivory tibetan carpet, full view" },
     { src: "/images/products/PCC -05433 - 5-25- TIBETAN -  HAND SPUN WOOL LOOP & CUT - TEXTURE CLOSE UP.webp", alt: "Close-up of the carpet's pile" },
   ],
   featured: true,
@@ -295,7 +295,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A sophisticated charcoal grey Tibetan carpet featuring an organic linear pattern with subtle white and light grey accents. Its rich, textured surface and understated design create a contemporary aesthetic, ideal for modern interiors.",
   images: [
-    { src: "/images/products/PCC - 05354 -4-20 -TIBETAN CARPET- HAND SPUN WOOL.jpg", alt: "Beige & ivory tibetan carpet, full view" },
+    { src: "/images/products/PCC - 05354 -4-20 -TIBETAN CARPET- HAND SPUN WOOL.webp", alt: "Beige & ivory tibetan carpet, full view" },
     { src: "/images/products/PCC - 05354 -4-20 -TIBETAN CARPET- HAND SPUN WOOL CLOSE UP Background Removed.webp", alt: "Close-up of the carpet's pile" },
   ],
   featured: true,
@@ -313,7 +313,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A hand-knotted Nepali carpet with an antique-inspired floral design in soft ivory, blue, green, and pink tones. Crafted from New Zealand wool and wool-Tencel-silk blend for a rich, textured finish.",
   images: [
-    { src: "/images/products/PCC - 09346 - 10-42 NEPALI - NEWZILAND WOOL & WOOL TENCIL SILk Blending.jpg", alt: "Red medallion hand-knotted carpet, full view" },
+    { src: "/images/products/PCC - 09346 - 10-42 NEPALI - NEWZILAND WOOL & WOOL TENCIL SILk Blending.webp", alt: "Red medallion hand-knotted carpet, full view" },
   ],
   featured: true,
   tags: ["tibetan", "multi"],
@@ -330,7 +330,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A Persian carpet featuring an intricate floral and geometric design set against a warm ivory field, framed by a rich brown border. Subtle shades of sage green, rust, and muted blue create a timeless, elegant look.",
   images: [
-    { src: "/images/products/DSC07474a-Photoroom.jpg", alt: "A Persian carpet featuring an intricate floral and geometric design" },
+    { src: "/images/products/DSC07474a-Photoroom.webp", alt: "A Persian carpet featuring an intricate floral and geometric design" },
   ],
   featured: true,
   tags: ["persian-inspired", "multi"],
@@ -347,7 +347,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A Persian carpet featuring an elegant floral design with a soft sage-blue centre and an ivory border. Delicate motifs in muted brown, beige, and rust add a refined touch of traditional charm.",
   images: [
-    { src: "/images/products/DSC07479-Photoroom.jpg", alt: "A Persian carpet featuring an elegant floral design" },
+    { src: "/images/products/DSC07479-Photoroom.webp", alt: "A Persian carpet featuring an elegant floral design" },
   ],
   featured: true,
   tags: ["persian-inspired", "multi"],
@@ -364,7 +364,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A Persian carpet featuring traditional geometric and ornamental motifs in deep blue, rust brown, golden ochre, and ivory. Its rich colours and intricate patterns bring a distinctive touch of heritage and elegance to any interior.",
   images: [
-    { src: "/images/products/DSC07458-Photorooma.jpg", alt: "A Persian carpet featuring traditional geometric and ornamental motifs" },
+    { src: "/images/products/DSC07458-Photorooma.webp", alt: "A Persian carpet featuring traditional geometric and ornamental motifs" },
   ],
   featured: true,
   tags: ["persian-inspired", "multi"],
@@ -381,7 +381,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A Persian carpet featuring a bold, symmetrical floral medallion design in soft beige, sky blue, and terracotta. Intricate ornamental detailing and a contrasting blue border give it a timeless, elegant appeal.",
   images: [
-    { src: "/images/products/DSC07486b-Photoroom (1).jpg", alt: "A Persian carpet featuring a bold, symmetrical floral medallion design" },
+    { src: "/images/products/DSC07486b-Photoroom (1).webp", alt: "A Persian carpet featuring a bold, symmetrical floral medallion design" },
   ],
   featured: true,
   tags: ["persian-inspired", "multi"],
@@ -450,7 +450,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A shaggy textured grey carpet featuring an intricate, irregular looped surface with a distinctive sculptural appearance. Its blend of charcoal and soft grey tones creates depth and a contemporary statement.",
   images: [
-    { src: "/images/products/DSC04834.JPG", alt: "A shaggy textured grey carpet" },
+    { src: "/images/products/DSC04834.webp", alt: "A shaggy textured grey carpet" },
   ],
   featured: true,
   tags: ["shaggy-textured", "grey"],
@@ -468,7 +468,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A richly textured shaggy carpet featuring a deep burgundy and wine-red base with subtle golden and beige highlights. Its dense, irregular yarn construction creates a distinctive, layered surface with a warm, luxurious appeal.",
   images: [
-    { src: "/images/products/DSC04827.JPG", alt: "A richly textured shaggy carpet" },
+    { src: "/images/products/DSC04827.webp", alt: "A richly textured shaggy carpet" },
   ],
   featured: true,
   tags: ["shaggy-textured", "multi"],

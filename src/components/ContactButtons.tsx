@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 export interface WhatsAppContact {
   /** First name. Together with `photo`, switches the button to the face + name layout. */
   name?: string;
-  /** Square face photo in /public, e.g. "/images/team/face-iftekhar.jpg". */
+  /** Square face photo in /public, e.g. "/images/team/face-iftekhar.webp". */
   photo?: string;
   label?: string;
   value: string;

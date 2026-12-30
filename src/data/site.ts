@@ -84,9 +84,9 @@ export const mainNav = [
 export const footerNav = [...mainNav.filter((n) => n.href !== "/"), { label: "Contact", href: "/contact" }] as const;
 
 export const whatsappContacts = [
-  { name: "Iftekhar Javed Ansari", value: site.phone, number: site.whatsappNumber, photo: "/images/team/face-iftekhar.jpg" },
-  { name: "Ishtiaque Alam Ansari", value: "+91 98392 97161", number: "919839297161", photo: "/images/team/face-ishtiaque.jpg" },
-  { name: "Ajaz Ahmad Ansari", value: "+91 99840 85192", number: "919984085192", photo: "/images/team/face-ajaz.jpg" },
+  { name: "Iftekhar Javed Ansari", value: site.phone, number: site.whatsappNumber, photo: "/images/team/face-iftekhar.webp" },
+  { name: "Ishtiaque Alam Ansari", value: "+91 98392 97161", number: "919839297161", photo: "/images/team/face-ishtiaque.webp" },
+  { name: "Ajaz Ahmad Ansari", value: "+91 99840 85192", number: "919984085192", photo: "/images/team/face-ajaz.webp" },
 ];
 
 export const whatsappUrlFor = (number: string, text = "Hello, I would like to discuss a carpet project.") =>

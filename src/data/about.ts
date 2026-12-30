@@ -78,9 +78,9 @@ export interface TeamMember {
 }
 
 export const team: TeamMember[] = [
-  { name: "Ishtiaque Alam Ansari", role: "Chief Operations Officer", photo: "/images/team/ishtiaque-alam-ansari.jpg" },
-  { name: "Iftekhar Javed Ansari", role: "Chief Customer Relations Officer", photo: "/images/team/iftekhar-javed-ansari.jpg" },
-  { name: "Ajaz Ahmad Ansari", role: "Chief Finance Officer", photo: "/images/team/ajaz-ahmad-ansari.jpg" },
+  { name: "Ishtiaque Alam Ansari", role: "Chief Operations Officer", photo: "/images/team/ishtiaque-alam-ansari.webp" },
+  { name: "Iftekhar Javed Ansari", role: "Chief Customer Relations Officer", photo: "/images/team/iftekhar-javed-ansari.webp" },
+  { name: "Ajaz Ahmad Ansari", role: "Chief Finance Officer", photo: "/images/team/ajaz-ahmad-ansari.webp" },
 ];
 
 // These are shown publicly. Delete any line you would rather not display.
