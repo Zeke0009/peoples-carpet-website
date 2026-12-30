@@ -121,7 +121,7 @@ export const products: Product[] = [
   description: "A hand-loomed carpet in a rich blue tone with a subtle, textured surface. Crafted from wool and Tencel for a soft, contemporary finish.",
   images: [
     { src: "/images/products/PCC - 08116 -HAND LOOM - MATERIAL -WOOL,& TENCEL.jpg", alt: "Rich blue tone hand-loom carpet, full view" },
-    { src: "/images/products/PCC - 08116 -HAND LOOM - MATERIAL -WOOL,& TENCEL.CLOSE UP CORNER.jpg", alt: "Close-up of the carpet's pile and loom" },
+    { src: "/images/products/PCC - 08116 -HAND LOOM - MATERIAL -WOOL,& TENCEL.CLOSE UP CORNER.webp", alt: "Close-up of the carpet's pile and loom" },
   ],
   featured: true,
   tags: ["hand-loom", "blue"],
@@ -139,7 +139,7 @@ export const products: Product[] = [
   description: "A hand-loomed carpet in a rich green tone with a subtle, textured surface. Crafted from wool and Tencel for a soft, contemporary finish.",
   images: [
     { src: "/images/products/PCC - 07906- Hand Loom - Bamboo Silk- Ombre Blue (17).jpg", alt: "Rich blue tone hand-loom carpet, full view" },
-    { src: "/images/products/PCC - 07906- Hand Loom - Bamboo Silk- Ombre Blue (18).jpg", alt: "Close-up of the carpet's pile and loom" },
+    { src: "/images/products/PCC - 07906- Hand Loom - Bamboo Silk- Ombre Blue (18).webp", alt: "Close-up of the carpet's pile and loom" },
   ],
   featured: true,
   tags: ["hand-loom", "green"],
@@ -260,7 +260,7 @@ export const products: Product[] = [
   description: "A hand-knotted Tibetan carpet with an abstract linear pattern in soft ivory and light grey tones.Crafted from hand-spun wool with a distinctive loop-and-cut texture.",
   images: [
     { src: "/images/products/PCC -05427 -5-25 TIBETAN - HAND SPUN WOOL - LOOP & CUT TEXTURE.jpg", alt: "abstract linear pattern tibetan carpet, full view" },
-    { src: "/images/products/PCC -05427 -5-25 TIBETAN - HAND SPUN WOOL - LOOP & CUT TEXTURE CLOSE UP.jpg", alt: "Close-up of the carpet's pile" },
+    { src: "/images/products/PCC -05427 -5-25 TIBETAN - HAND SPUN WOOL - LOOP & CUT TEXTURE CLOSE UP.webp", alt: "Close-up of the carpet's pile" },
   ],
   featured: true,
   tags: ["tibetan", "ivory"],
@@ -278,7 +278,7 @@ export const products: Product[] = [
   description: "A hand-knotted Tibetan carpet with an abstract linear pattern in soft ivory and beige tones. Crafted from hand-spun wool with a textured loop-and-cut finish.",
   images: [
     { src: "/images/products/PCC -05433 - 5-25- TIBETAN -  HAND SPUN WOOL LOOP & CUT - TEXTURE.jpg", alt: "Beige & ivory tibetan carpet, full view" },
-    { src: "/images/products/PCC -05433 - 5-25- TIBETAN -  HAND SPUN WOOL LOOP & CUT - TEXTURE CLOSE UP.jpg", alt: "Close-up of the carpet's pile" },
+    { src: "/images/products/PCC -05433 - 5-25- TIBETAN -  HAND SPUN WOOL LOOP & CUT - TEXTURE CLOSE UP.webp", alt: "Close-up of the carpet's pile" },
   ],
   featured: true,
   tags: ["tibetan", "Beige"],
@@ -296,7 +296,7 @@ export const products: Product[] = [
   description: "A sophisticated charcoal grey Tibetan carpet featuring an organic linear pattern with subtle white and light grey accents. Its rich, textured surface and understated design create a contemporary aesthetic, ideal for modern interiors.",
   images: [
     { src: "/images/products/PCC - 05354 -4-20 -TIBETAN CARPET- HAND SPUN WOOL.jpg", alt: "Beige & ivory tibetan carpet, full view" },
-    { src: "/images/products/PCC - 05354 -4-20 -TIBETAN CARPET- HAND SPUN WOOL CLOSE UP Background Removed.jpg", alt: "Close-up of the carpet's pile" },
+    { src: "/images/products/PCC - 05354 -4-20 -TIBETAN CARPET- HAND SPUN WOOL CLOSE UP Background Removed.webp", alt: "Close-up of the carpet's pile" },
   ],
   featured: true,
   tags: ["tibetan", "Grey"],
@@ -398,7 +398,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A contemporary plain carpet featuring a subtle ombré effect, transitioning from soft ivory to deep charcoal grey. Its smooth texture and minimalist design create a sophisticated, understated look.",
   images: [
-    { src: "/images/products/Decorative Rug - 1.jpg", alt: "Red medallion hand-knotted carpet, full view" },
+    { src: "/images/products/Decorative Rug - 1.webp", alt: "Red medallion hand-knotted carpet, full view" },
   ],
   featured: true,
   tags: ["decorative-rugs", "ivory" , "grey"],
@@ -415,7 +415,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A contemporary brown carpet featuring a distinctive combination of fine chevron, dotted, and linear patterns. Its rich earthy tones and geometric texture create a warm, modern aesthetic.",
   images: [
-    { src: "/images/products/Decorative Rug - 2.jpg", alt: "A contemporary brown carpet" },
+    { src: "/images/products/Decorative Rug - 2.webp", alt: "A contemporary brown carpet" },
   ],
   featured: true,
   tags: ["decorative-rugs", "brown"],
@@ -432,7 +432,7 @@ export const products: Product[] = [
   pile: "Medium",
   description: "A contemporary dark charcoal grey carpet featuring a subtle, finely woven texture with understated tonal variations. Its clean, minimalist design offers a versatile and sophisticated look for modern interiors.",
   images: [
-    { src: "/images/products/Decorative Rug - 3.jpg", alt: "A contemporary dark charcoal grey carpet" },
+    { src: "/images/products/Decorative Rug - 3.webp", alt: "A contemporary dark charcoal grey carpet" },
   ],
   featured: true,
   tags: ["decorative-rugs", "charcoal-grey"],

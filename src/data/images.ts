@@ -50,7 +50,7 @@ export const images = {
     "hand-loom": ph("/images/types/PCC - 08116 -HAND LOOM - MATERIAL -WOOL,& TENCEL.jpg", "Hand-loom carpet with tonal woven bands"),
     tibetan: ph("/images/types/PCC -05427 -5-25 TIBETAN - HAND SPUN WOOL - LOOP & CUT TEXTURE.jpg", "Tibetan-style carpet with a bold central medallion"),
     tufted: ph("/images/types/tufted.svg", "Tufted carpet with loop texture"),
-    "decorative-rugs": ph("/images/types/Decorative Rug - 3.jpg", "Decorative rug with a geometric pattern"),
+    "decorative-rugs": ph("/images/types/Decorative Rug - 3.webp", "Decorative rug with a geometric pattern"),
     "persian-inspired": ph("/images/types/DSC07474a-Photoroom.jpg", "Persian-inspired carpet with a central medallion"),
     "shaggy-textured": ph("/images/types/DSC04834.JPG", "Shaggy carpet with high pile"),
   },
