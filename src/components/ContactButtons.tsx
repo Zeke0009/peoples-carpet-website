@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 export interface WhatsAppContact {
   /** First name. Together with `photo`, switches the button to the face + name layout. */
   name?: string;
-  /** Square face photo in /public, e.g. "/images/team/face-iftekhar.webp". */
+  /** Square face photo in /public, e.g. "/images/team/face-iftekhar.jpg". */
   photo?: string;
   label?: string;
   value: string;
@@ -61,11 +61,11 @@ export function ContactButtons({
           target="_blank"
           rel="noopener noreferrer"
           aria-label={c.name ? `WhatsApp ${c.name}, ${c.value}` : undefined}
-          className="flex min-h-24 items-center gap-5 rounded-lg border border-ivory/10 bg-charcoal px-6 text-ivory transition-colors duration-500 hover:bg-ink-soft"
+          className="flex min-h-24 items-center gap-3 rounded-lg border border-ivory/10 sm:gap-5 bg-charcoal px-6 text-ivory transition-colors duration-500 hover:bg-ink-soft"
         >
           {c.photo ? (
             <span className="relative shrink-0">
-              <span className="block h-16 w-16 overflow-hidden rounded-full ring-1 ring-taupe/70 ring-offset-[3px] ring-offset-charcoal">
+              <span className="block h-14 w-14 overflow-hidden sm:h-16 sm:w-16 rounded-full ring-1 ring-taupe/70 ring-offset-[3px] ring-offset-charcoal">
                 <Image src={c.photo} alt="" width={128} height={128} className="h-full w-full object-cover" />
               </span>
               <span className="absolute -bottom-1 -right-1 flex h-6 w-6 items-center justify-center rounded-full bg-taupe text-charcoal ring-2 ring-charcoal">
@@ -78,8 +78,8 @@ export function ContactButtons({
           <span>
             {c.name ? (
               <>
-                <span className="block font-sans text-xl font-semibold uppercase tracking-wide">{c.name}</span>
-                <span className="mt-1 block font-sans text-lg font-medium tabular-nums text-taupe">{c.value}</span>
+                <span className="block whitespace-nowrap font-sans text-[clamp(12px,3.8vw,16px)] font-semibold uppercase tracking-normal sm:text-xl sm:tracking-wide">{c.name}</span>
+                <span className="mt-1 block font-sans text-[15px] font-medium tabular-nums text-taupe sm:text-lg">{c.value}</span>
               </>
             ) : (
               <>
