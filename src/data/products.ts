@@ -84,7 +84,7 @@ export const products: Product[] = [
   description: "A hand-tufted carpet with delicate floral motifs in soft blue, green, beige, and earthy brown tones. Crafted from wool with a light, elegant palette and natural botanical detailing.",
   images: [
     { src: "/images/products/PCC -008728 HAND TUFTED CARPET MATERIAL 10 COUNT WOOL SPICE DYING.webp", alt: "Beige, ivory, blue, brown hand-tufted carpet, full view" },
-    { src: "/images/products/DSC08263.JPG", alt: "Close-up of the carpet's pile and colour" },
+    { src: "/images/products/DSC08263.webp", alt: "Close-up of the carpet's pile and colour" },
   ],
   featured: true,
   tags: ["hand-tufted", "Beige","blue", "brown","ivory"],
@@ -102,7 +102,7 @@ export const products: Product[] = [
   description: "A hand-tufted carpet with traditional geometric motifs in rust, ivory, and light blue tones. Crafted from wool using spice-dyed colors for a warm, vintage character.",
   images: [
     { src: "/images/products/PCC 08801 HAND TUFTED CARPET MATERIAL 10 COUNT WOOL SPICE DYING.webp", alt: "Rust, ivory, and livory tones hand-tufted carpet, full view" },
-    { src: "/images/products/DSC08274.JPG", alt: "Rust, ivory, and light blue tones hand-tufted carpet, full view" },
+    { src: "/images/products/DSC08274.webp", alt: "Rust, ivory, and light blue tones hand-tufted carpet, full view" },
   ],
   featured: true,
   tags: ["hand-tufted", "Rust","ivory","light blue"],
